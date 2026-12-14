@@ -1,0 +1,6 @@
+{
+  "name": "Prannex Digital",
+  "description": "Full-service digital agency offering Digital Marketing, Graphic Design, Video Editing, and Social Media Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
